@@ -1,0 +1,5 @@
+from sklearn.metrics.pairwise import cosine_similarity
+
+def get_similarity(vectors):
+    score = cosine_similarity(vectors[0], vectors[1])
+    return score[0][0]
